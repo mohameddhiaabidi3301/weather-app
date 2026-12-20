@@ -126,6 +126,5 @@ weather-app/
 ## Author
 
 **Mohamed Dhia Abidi**
-- Email: dhiaabidi1958@gmail.com
 - LinkedIn: https://www.linkedin.com/in/mohamed-dhia-abidi/
 - GitHub: https://github.com/mohameddhiaabidi3301
